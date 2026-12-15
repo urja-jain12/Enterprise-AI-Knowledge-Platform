@@ -16,3 +16,5 @@ python-dotenv==1.0.1
 glassflow-rius>=1.0,<2.0
 python-dotenv
 boto3
+
+psycopg[binary]
